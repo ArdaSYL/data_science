@@ -1,7 +1,7 @@
 # What's a Metro Stop Worth?
 
 Decoding Ankara's rental market from listings, maps and text.
-[Name 1], [Name 2] · [Course] · [University] · December 2026
+Arda Sayil, Ilke Semerci · Data Science · Ankara Yildirim Beyazit University · December 2026
 
 We collected 556 rental adverts, joined them with OpenStreetMap, and asked what a nearby metro station adds to the rent, whether "close to metro" adverts are true, and where rents look high or low.
 
