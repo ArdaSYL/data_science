@@ -1,0 +1,563 @@
+﻿word,n,areas,diff_pct,t
+kapalı otopark,88,48,13.3,4.78
+salonu,50,35,16.2,4.78
+kapalı,186,84,10.4,4.74
+prestijli,86,40,11.4,4.6
+açık kapalı,53,34,15.2,4.55
+blok,61,25,11.9,4.37
+seçkin,50,25,15.1,4.05
+spor salonu,31,25,17.8,4.01
+şarj,18,17,22.0,3.94
+makinesi,76,30,10.5,3.86
+lüks,35,25,18.3,3.84
+bulaşık makinesi,65,23,10.8,3.76
+bulaşık,75,25,9.8,3.73
+kapalı yüzme,51,19,9.9,3.71
+modern,127,52,8.7,3.68
+sauna,55,19,9.6,3.63
+fitness,54,18,9.7,3.57
+fırın,91,31,9.2,3.49
+ankastre,119,45,8.1,3.47
+sosyal,151,70,7.7,3.34
+bekliyor,64,33,8.9,3.34
+ocak,96,36,8.5,3.33
+buzdolabı,26,19,17.5,3.15
+elektrikli,25,20,16.4,3.11
+prestijli yaşam,39,14,10.4,3.09
+proje,42,18,9.9,3.09
+dairede,24,19,13.8,3.07
+tahsisli,20,13,10.8,3.06
+manzaralı,66,49,9.4,3.02
+sakinlerine,30,12,12.2,2.97
+alanları,126,59,6.7,2.94
+ocak fırın,38,11,7.9,2.93
+keyifli,28,23,14.8,2.89
+konfor,26,22,16.5,2.89
+konutları,17,11,15.9,2.87
+ayrıcalıklı yaşam,38,19,10.8,2.84
+yüzme havuzu,66,26,7.7,2.81
+ayrıcalıklı,48,22,9.0,2.81
+sitesinde,30,24,14.0,2.79
+yüzme,68,27,7.4,2.79
+havuzu,69,27,7.4,2.78
+marka,33,19,11.0,2.77
+merkezi ısıtma,25,20,12.4,2.75
+eşyalı,77,52,8.9,2.73
+ideal seçenek,17,15,17.3,2.69
+giyinme,30,23,10.6,2.64
+yaşam,209,102,5.7,2.56
+marka ankastre,19,11,15.3,2.56
+peyzaj alanları,25,16,11.4,2.53
+odası,80,43,6.2,2.48
+full eşyalı,25,20,13.3,2.48
+iletişime geçiniz,24,20,12.7,2.47
+geçiniz,24,20,12.7,2.47
+hizmeti,30,21,14.6,2.45
+spor,61,43,8.6,2.45
+kaliteli,31,20,12.5,2.43
+sahip,91,53,6.5,2.43
+sizleri,36,15,6.7,2.39
+sizleri bekliyor,36,15,6.7,2.39
+full,40,33,10.2,2.37
+fırın davlumbaz,35,12,5.6,2.35
+ebeveyn,47,35,6.6,2.35
+seçkin yaşam,30,9,7.4,2.34
+çamaşır,54,33,7.2,2.33
+manzarası,40,21,6.7,2.26
+sadece,19,17,13.5,2.24
+eşsiz,22,13,12.1,2.23
+depozito,24,22,13.3,2.22
+lokasyonlarından,19,17,14.6,2.18
+sitesi,62,43,7.2,2.17
+jeneratör,35,23,8.9,2.15
+buhar,33,9,5.6,2.15
+blokta,18,12,8.0,2.1
+internet,23,15,10.9,2.08
+sauna buhar,30,9,5.8,2.08
+giyinme odası,22,18,8.7,2.04
+buhar odası,30,8,5.7,2.04
+konforlu,129,69,4.6,2.04
+aidat,29,25,10.9,2.03
+ölçer,43,21,6.2,2.03
+site,156,70,4.7,2.02
+yüksek,43,34,7.5,2.0
+seçenek,23,21,11.2,1.99
+koleji,39,12,6.6,1.96
+yakın,141,90,4.6,1.94
+manzara,26,19,10.4,1.94
+oyun alanları,53,26,5.1,1.93
+projelerinden,42,17,5.6,1.91
+yerden,34,23,9.2,1.9
+natura,41,10,5.6,1.88
+yerden ısıtma,32,22,9.5,1.88
+eşyalar,25,19,8.9,1.88
+kafe,17,12,12.1,1.87
+yolu,56,36,7.0,1.86
+beytepe,18,9,6.3,1.86
+davlumbaz,72,26,4.8,1.85
+basketbol sahası,18,13,10.6,1.84
+yaşam arayanlar,22,18,9.2,1.83
+sunduğu,35,24,7.7,1.83
+deposu,48,26,5.8,1.77
+yakın konumda,21,13,9.8,1.77
+ısıtma,87,56,5.2,1.76
+center,39,14,5.5,1.75
+fırsatı,27,21,9.4,1.74
+ebeveyn banyosu,28,23,6.0,1.74
+beyaz,17,16,12.5,1.73
+konut,46,38,7.2,1.71
+yaşam sunmaktadır,52,24,5.0,1.7
+alanına sahip,64,34,5.4,1.69
+sunan,54,36,6.4,1.67
+açık,178,101,3.8,1.66
+sosyal yaşam,54,28,5.3,1.66
+incek,51,9,4.6,1.63
+banyosu,32,25,5.3,1.62
+konforlu yaşam,100,55,3.7,1.6
+otopark,182,102,3.6,1.58
+lütfen,82,49,4.6,1.58
+oluşan,37,15,4.5,1.57
+duraklarına,51,40,5.2,1.54
+ayrıca,22,20,8.3,1.52
+alan,155,72,3.4,1.51
+çelik,31,26,7.8,1.51
+eskişehir yolu,24,14,8.6,1.5
+taşıma duraklarına,24,21,7.4,1.48
+çeken,25,8,5.5,1.46
+dikkat çeken,25,8,5.5,1.46
+huzurlu,24,22,7.3,1.46
+kapı,37,25,6.9,1.45
+mevcuttur,65,39,4.2,1.45
+ölçer sistemi,25,8,4.8,1.45
+özellikler,23,21,6.0,1.44
+arada,38,30,6.5,1.43
+eskişehir,25,15,7.9,1.43
+lütfen iletişime,23,20,7.7,1.43
+hamam,37,12,2.9,1.42
+çocuk,118,51,3.2,1.41
+gömme,23,20,8.2,1.4
+üzerine,32,11,3.7,1.4
+yürüyüş,77,32,3.3,1.39
+modern yaşam,30,11,4.9,1.39
+bizimle iletişime,24,17,4.7,1.38
+hamam sauna,31,9,3.0,1.37
+tasarımı,22,14,6.7,1.37
+peyzaj,80,39,3.7,1.37
+sahası,26,18,5.8,1.34
+çamaşır makinesi,22,18,6.4,1.33
+sıfır,73,38,3.7,1.33
+yangın,23,18,7.1,1.32
+istasyonu,41,33,5.5,1.32
+adet,87,50,3.8,1.32
+projesinde,17,11,9.9,1.31
+ankastre ocak,37,11,3.4,1.31
+brüt,81,56,3.9,1.31
+çocuk oyun,95,47,3.2,1.3
+alanına,86,45,3.7,1.3
+güvenlik,161,69,2.9,1.28
+katlı,64,36,3.4,1.28
+daireyi görmek,19,16,9.3,1.28
+çamaşır odası,18,12,6.9,1.27
+hidrofor,17,11,7.7,1.25
+güvenlik hizmeti,23,16,8.8,1.25
+arayanlar ideal,20,18,7.1,1.25
+çelik kapı,26,22,7.5,1.24
+sistemi,141,65,2.9,1.22
+davlumbaz bulaşık,39,9,2.6,1.22
+yolları,32,11,3.7,1.22
+büyük,26,17,4.5,1.22
+bilgi randevu,44,34,4.5,1.22
+oyun,102,50,2.9,1.21
+eşyasız,36,15,3.6,1.21
+eşya,18,15,7.5,1.2
+özel,106,60,3.1,1.2
+nezih,20,20,5.9,1.16
+yaşamın,25,18,5.9,1.14
+bulunmaktadır,84,49,3.1,1.14
+sunmaktadır,100,55,3.0,1.14
+görmek lütfen,22,20,6.3,1.13
+şehrin,23,20,4.6,1.13
+mimarisi,33,14,4.0,1.11
+kullanım,154,89,2.5,1.1
+site içerisinde,46,40,4.5,1.09
+imkanı,29,22,4.9,1.08
+görüntülü,35,23,5.0,1.05
+içerisinde,71,48,3.5,1.04
+balkonlu,27,23,5.1,1.04
+olanakları,46,22,3.1,1.03
+kira,33,30,5.4,1.03
+arayanlar,39,32,3.8,1.01
+kira bedeli,19,18,7.2,1.0
+zengin sosyal,21,8,3.8,0.99
+yeşil,42,34,3.8,0.97
+kamera,52,36,3.3,0.97
+kiralıktır,69,53,3.1,0.97
+alışveriş,70,51,3.0,0.97
+zemin,27,22,4.8,0.96
+yatırım,21,19,4.8,0.95
+yatak,44,26,3.6,0.94
+sağlamaktadır,39,19,3.2,0.94
+kaçırılmayacak,25,23,5.8,0.91
+alanı sunmaktadır,21,19,5.9,0.91
+görevlisi,25,20,3.7,0.9
+lütfen arayınız,41,30,3.6,0.9
+yaşam alanları,41,33,3.7,0.89
+banyolu,18,18,4.3,0.88
+kiralama,24,23,4.7,0.88
+sağlığı,22,19,4.2,0.87
+cepheli,56,42,2.9,0.87
+site olanakları,28,10,2.3,0.86
+yaşamı,59,33,2.6,0.85
+dahil,19,14,4.4,0.84
+devamını,305,136,2.0,0.83
+kapalı mutfak,19,14,4.7,0.83
+belgesi,18,16,3.1,0.82
+güvenlik kamera,31,23,2.8,0.82
+yürüyüş yolları,30,11,2.5,0.81
+biri,30,26,3.5,0.8
+detaylar,39,19,3.0,0.8
+siemens,18,8,4.3,0.79
+aile sağlığı,20,18,3.8,0.79
+yenilenmiş,18,18,4.2,0.79
+dairenin,76,47,2.2,0.78
+ofis,30,22,3.9,0.77
+mutfak,143,77,1.7,0.75
+zengin,24,11,3.2,0.74
+banyo,97,62,2.1,0.74
+kurumlarına,41,18,2.1,0.72
+ayrı,19,15,3.2,0.71
+ankastre mutfak,23,12,3.1,0.69
+saat,32,25,2.7,0.69
+duraklarına yürüme,18,14,2.8,0.66
+noktalara,29,11,2.3,0.66
+sunuyor,48,24,2.2,0.65
+kullanım alanına,75,42,1.9,0.65
+bedeli,23,22,4.2,0.64
+ferah,156,86,1.4,0.64
+otoparklı,21,18,2.5,0.63
+görmek,95,71,1.8,0.62
+dairemizin,41,24,1.8,0.61
+mevcut,26,21,3.7,0.6
+gayrimenkul,93,64,1.5,0.58
+brüt kullanım,47,34,2.3,0.58
+dikkat,39,20,1.8,0.56
+amerikan mutfak,34,21,2.1,0.54
+güneş,22,16,2.7,0.54
+gibi,64,31,1.5,0.53
+adına,21,15,2.2,0.53
+şehir,96,60,1.4,0.52
+görüntülü diyafon,23,15,3.1,0.52
+okullara,28,24,1.9,0.51
+önemli noktalara,26,8,1.7,0.5
+modern mimarisi,28,12,2.0,0.5
+sağlığı merkezi,20,17,2.5,0.5
+konumu,69,54,1.5,0.49
+ocak davlumbaz,32,15,2.3,0.49
+daireyi,72,55,1.6,0.49
+yanı,25,22,2.7,0.48
+aile yaşamı,31,11,1.7,0.48
+profesyonel,31,24,2.3,0.48
+gözde,26,8,1.1,0.45
+konumda,69,49,1.3,0.45
+birinde,17,14,2.1,0.45
+araç,31,26,2.4,0.44
+ısıtma sistemi,45,31,1.9,0.44
+yapısıyla,31,13,1.2,0.44
+bilgi daireyi,28,24,2.6,0.43
+basketbol,32,21,1.8,0.43
+yapılı,29,27,1.8,0.43
+erişim,55,41,1.4,0.39
+kolaylığı,46,24,1.2,0.38
+ideal,86,48,1.0,0.36
+alanı,215,106,0.8,0.36
+balkonu,24,23,1.5,0.36
+bilgi,225,117,0.8,0.35
+dolabı,19,14,1.3,0.34
+kullanım alanı,82,61,1.0,0.34
+otobüs dolmuş,19,16,1.7,0.34
+bina,76,58,1.0,0.33
+bilgi lütfen,22,14,1.3,0.33
+dolapları,17,15,1.5,0.31
+memur,18,14,1.7,0.31
+lokasyon avantajları,33,12,0.8,0.31
+mimari,21,15,1.1,0.3
+koru,22,12,2.0,0.29
+kamera sistemi,41,30,1.0,0.29
+mülkiyetli,18,17,2.1,0.29
+vadi,18,14,1.9,0.29
+fırsat,19,15,1.6,0.28
+geniş,178,84,0.6,0.28
+diyafon,24,16,1.6,0.28
+memur kefil,17,13,1.7,0.28
+içinde,28,18,1.0,0.27
+alanlar,32,22,1.0,0.26
+yakın konum,24,17,1.1,0.25
+sayısı,24,19,1.5,0.25
+parkı,52,31,0.8,0.24
+çevre,74,43,0.7,0.24
+almak daireyi,19,18,1.2,0.21
+çıkan,60,48,0.7,0.2
+randevu,72,50,0.6,0.2
+lokasyon,72,44,0.4,0.17
+kolay erişim,48,37,0.6,0.16
+vestiyer,55,43,0.4,0.14
+toplam,46,23,0.4,0.14
+binada,39,34,0.5,0.14
+yetkili,54,38,0.4,0.13
+malzeme,17,9,0.7,0.13
+daireyi yerinde,44,38,0.6,0.13
+imkânı,37,30,0.6,0.13
+kullanışlı yaşam,24,18,0.6,0.12
+taşınmaya hazır,25,20,0.6,0.12
+değil,18,15,0.9,0.12
+daireye,36,19,0.4,0.11
+olup,82,56,0.3,0.11
+parke,29,22,0.4,0.1
+amerikan,53,31,0.3,0.1
+asansör,79,51,0.3,0.1
+sahiptir,46,37,0.3,0.09
+yaşam alanı,109,62,0.2,0.09
+ferah yaşam,36,29,0.4,0.08
+almak,59,43,0.2,0.07
+güvenli,57,43,0.3,0.07
+ortamı,18,14,0.3,0.06
+marketlere,30,27,0.2,0.05
+geniş peyzaj,37,17,0.1,0.04
+yalnızca,23,19,0.2,0.04
+yatak odası,21,18,0.2,0.04
+bulvarı,28,23,0.1,0.03
+başkent,26,12,0.2,0.03
+bakımlı,34,28,0.1,0.02
+göre,19,16,0.1,0.02
+asansörlü,30,24,-0.1,-0.03
+detaylı bilgi,208,115,-0.1,-0.04
+alanına sahiptir,19,15,-0.3,-0.05
+günlük,86,69,-0.2,-0.05
+yalıtımı,32,25,-0.3,-0.07
+bilgi almak,58,43,-0.2,-0.07
+ulaşım kolaylığı,42,20,-0.3,-0.08
+iletişim,21,16,-0.4,-0.09
+bölgelerinden,33,26,-0.3,-0.09
+minibüs,20,18,-0.6,-0.09
+kiracısını,17,16,-0.5,-0.09
+taşınmaya,38,29,-0.5,-0.1
+kullanıma,21,20,-0.4,-0.1
+eğitim,75,36,-0.3,-0.11
+detaylı,209,116,-0.2,-0.11
+park,57,46,-0.4,-0.11
+dakika,30,25,-0.4,-0.12
+metroya,27,22,-0.6,-0.13
+metro istasyonu,24,22,-0.7,-0.15
+oyun alanı,20,17,-0.7,-0.16
+merkezi konumu,34,31,-0.7,-0.17
+noktalarına yakın,23,20,-0.7,-0.17
+tamamen,18,16,-1.2,-0.18
+bulunduğu,42,20,-0.7,-0.19
+lisesi,19,16,-0.9,-0.19
+başkent üniversitesi,21,8,-1.1,-0.2
+merkezlerine,24,18,-0.9,-0.2
+adet asansör,28,16,-0.6,-0.2
+çift,48,38,-0.6,-0.21
+fırın ocak,22,11,-1.1,-0.22
+metro,100,61,-0.6,-0.23
+değerli,21,17,-1.2,-0.23
+toplu taşıma,63,50,-0.8,-0.24
+taşıma,63,50,-0.8,-0.24
+fonksiyonel,23,19,-1.3,-0.24
+hemen taşınmaya,19,16,-1.9,-0.27
+olanaklarıyla,18,11,-1.2,-0.27
+okullar,24,23,-1.2,-0.27
+sistem,31,23,-1.1,-0.29
+geçebilirsiniz devamını,63,45,-0.9,-0.29
+yürüme mesafesindedir,38,30,-1.2,-0.29
+iletişime,133,88,-0.7,-0.3
+merkezi sistem,26,19,-1.3,-0.31
+mesafesindedir,46,36,-1.1,-0.31
+hastane,24,21,-1.2,-0.31
+diğer,18,16,-2.3,-0.33
+kamu,46,15,-0.7,-0.33
+mesafede,31,26,-1.5,-0.34
+oyun parkı,20,18,-2.1,-0.34
+tercih edilen,40,31,-1.2,-0.35
+edilen,40,31,-1.2,-0.35
+kullanışlı planı,23,23,-2.1,-0.36
+devlet,24,20,-1.9,-0.36
+danışmanı devamını,19,18,-2.0,-0.37
+yeni,90,67,-1.0,-0.37
+yerinde görmek,67,57,-1.2,-0.37
+bilgi gösterimi,18,18,-2.4,-0.37
+ulaşım avantajları,17,13,-1.6,-0.39
+avantajları,89,52,-0.9,-0.39
+almaktadır,32,28,-1.6,-0.39
+sakin,21,17,-2.0,-0.4
+merkezi konumuyla,26,15,-1.4,-0.4
+balkon,119,80,-1.0,-0.4
+planı,43,43,-1.7,-0.41
+kuzey,20,17,-2.8,-0.43
+konumuyla,59,38,-1.2,-0.43
+katta,69,47,-1.4,-0.45
+konum avantajları,28,26,-2.2,-0.46
+ihtiyaçlara,18,18,-2.8,-0.46
+ferah kullanışlı,24,21,-2.0,-0.46
+taşınmaz,18,17,-2.2,-0.46
+özellikleri,155,93,-1.1,-0.47
+yakınlığı,40,18,-1.4,-0.47
+bağımsız,19,17,-2.4,-0.47
+site özellikleri,47,31,-1.5,-0.48
+semt,26,23,-1.9,-0.48
+merkezinde,22,21,-2.5,-0.48
+katında,22,19,-2.5,-0.5
+özellikleri brüt,17,13,-2.6,-0.5
+katı,19,16,-2.7,-0.51
+apartman,20,19,-2.8,-0.51
+düzenli,30,26,-2.5,-0.57
+bizimle,35,25,-1.7,-0.57
+katlı binanın,25,21,-1.9,-0.58
+çıkmaktadır,48,19,-1.5,-0.58
+bilgi yerinde,19,17,-2.5,-0.58
+bulunan,102,76,-1.5,-0.58
+çocuk parkı,22,9,-2.1,-0.61
+oturuma hazır,24,18,-3.9,-0.62
+alanı sunuyor,23,8,-2.0,-0.62
+ihtiyaç,55,44,-2.1,-0.63
+şehir hastanesi,23,15,-2.5,-0.64
+zeminler,21,21,-3.7,-0.64
+cadde,65,31,-1.8,-0.65
+hakkında,20,15,-2.3,-0.65
+kombi,26,21,-3.1,-0.66
+rahat,19,18,-3.1,-0.66
+giriş,46,38,-2.7,-0.67
+mesafesi,31,24,-2.3,-0.67
+peyzaj alanı,25,14,-2.7,-0.67
+merkezi,208,113,-1.5,-0.68
+kefil,27,20,-3.2,-0.68
+kapalı açık,20,16,-3.5,-0.69
+dolmuş,52,41,-2.3,-0.69
+doğalgaz,28,23,-3.1,-0.7
+yakını,33,27,-2.8,-0.73
+eczane,27,21,-3.4,-0.74
+durağı,35,27,-3.5,-0.74
+tercih,49,37,-2.3,-0.74
+hazır,65,41,-2.7,-0.76
+sayesinde,52,46,-2.9,-0.78
+uygun,66,51,-2.6,-0.79
+yenimahalle,32,17,-2.8,-0.79
+konum,162,96,-1.8,-0.8
+marketler,39,27,-3.2,-0.83
+arayınız,72,49,-2.6,-0.84
+konumdadır,24,23,-4.5,-0.85
+yakınlık,21,14,-4.6,-0.85
+toplu,89,68,-2.4,-0.87
+aile,90,54,-2.1,-0.87
+uygundur,25,22,-4.4,-0.87
+avantajlı,26,24,-4.0,-0.9
+merkezi konumda,29,24,-3.4,-0.91
+hakkında detaylı,18,14,-3.4,-0.91
+danışmanı,42,34,-3.4,-0.92
+hazırdır,17,14,-7.2,-0.93
+geniş ferah,34,30,-3.9,-0.93
+geniş kullanışlı,30,27,-4.0,-0.98
+metre,31,26,-4.4,-0.99
+üniversitesi,78,32,-2.5,-1.0
+gösterimi,24,22,-5.5,-1.01
+boyu,23,19,-4.1,-1.02
+eğitim araştırma,22,8,-2.9,-1.03
+kullanışlı,111,79,-2.5,-1.03
+araştırma,22,8,-2.9,-1.03
+yerinde,85,66,-2.9,-1.04
+anadolu,21,17,-5.5,-1.04
+duşakabin,22,18,-5.5,-1.06
+özellikleri geniş,22,19,-6.0,-1.07
+daireye özel,19,9,-5.5,-1.09
+hastanesine,27,14,-4.9,-1.1
+cami,18,15,-4.7,-1.12
+alanlarına,19,18,-6.4,-1.12
+aileler,33,32,-5.2,-1.14
+görmek iletişime,41,35,-4.9,-1.15
+doğal,21,18,-6.1,-1.18
+açısından,26,24,-5.8,-1.21
+olması,23,21,-6.1,-1.21
+hastanesi,54,39,-3.7,-1.21
+laminant,19,16,-5.0,-1.22
+gayrimenkul danışmanı,36,30,-5.0,-1.24
+karşısında,22,21,-5.7,-1.24
+kolay ulaşım,39,33,-4.1,-1.24
+salon,55,48,-3.8,-1.24
+yürüme mesafesi,28,22,-4.5,-1.25
+günlük ihtiyaç,40,35,-4.5,-1.28
+olmak,17,12,-8.4,-1.31
+yeşil alanlar,18,15,-6.5,-1.36
+seti,22,10,-4.3,-1.36
+bahçe,18,17,-7.9,-1.37
+kolay,79,56,-3.8,-1.37
+etimesgut,20,14,-7.4,-1.37
+yaklaşık,34,27,-5.2,-1.39
+okul,40,34,-4.8,-1.39
+batı,27,24,-5.8,-1.42
+doğu,23,21,-7.5,-1.42
+geçebilirsiniz,94,68,-3.7,-1.43
+vardır,28,24,-7.1,-1.43
+iletişime geçebilirsiniz,94,68,-3.7,-1.43
+aydınlık,52,40,-4.2,-1.44
+oturuma,33,24,-7.5,-1.45
+konum ulaşım,26,22,-7.2,-1.49
+seramik,17,15,-5.6,-1.49
+binanın,38,29,-4.6,-1.49
+ihtiyaç noktalarına,39,34,-5.2,-1.5
+dairemizi,17,15,-7.6,-1.51
+otobüs durağı,27,23,-8.0,-1.58
+şekilde,18,16,-9.5,-1.59
+otobüs,91,65,-4.2,-1.61
+oldukça,28,25,-7.5,-1.61
+konum avantajı,22,18,-6.4,-1.62
+ısınma,29,21,-6.9,-1.65
+mesafesinde,105,70,-3.9,-1.65
+yürüme mesafesinde,100,67,-4.0,-1.66
+açık otopark,87,65,-4.6,-1.74
+ideal seçenektir,40,18,-4.9,-1.76
+merkezine,34,26,-6.5,-1.78
+özellikleri kullanım,17,14,-8.3,-1.79
+sokak,28,26,-7.7,-1.8
+caddesi,44,38,-7.1,-1.83
+caddesi üzerinde,18,16,-11.4,-1.89
+önemli,52,28,-5.1,-1.9
+ulaşım,189,109,-4.1,-1.92
+metro istasyonuna,32,17,-5.7,-1.93
+istasyonuna,32,17,-5.7,-1.93
+mahallesinde,26,25,-6.9,-1.93
+üzerinde,55,47,-6.6,-1.99
+konumunda,17,17,-9.1,-2.0
+mesafededir,30,18,-7.1,-2.01
+güney,35,32,-7.5,-2.05
+yürüme,161,99,-4.5,-2.1
+durumdadır,20,20,-11.4,-2.15
+temiz,29,25,-8.6,-2.15
+noktalarına,74,60,-5.8,-2.17
+doğal ışık,17,14,-11.5,-2.22
+lise,22,19,-10.9,-2.26
+seçenektir,43,21,-6.1,-2.28
+ulaşım noktalarına,17,14,-10.7,-2.37
+merkezi konum,31,30,-9.3,-2.38
+ışık,20,17,-10.7,-2.39
+cephe,72,58,-6.3,-2.5
+hemen,59,48,-8.7,-2.53
+ulaşım avantajı,18,15,-10.5,-2.57
+market,82,62,-7.3,-2.6
+özellikle,20,19,-13.5,-2.71
+ferah aydınlık,17,15,-11.9,-2.8
+avantajı,62,43,-7.4,-2.81
+sağlık,68,51,-7.8,-2.97
+noktalarına yürüme,18,15,-10.8,-3.0
+ilkokul ortaokul,18,16,-13.5,-3.02
+durağına,24,11,-12.1,-3.09
+kombili,18,17,-14.3,-3.33
+kızılay,32,28,-14.2,-3.42
+ortaokul,20,18,-15.2,-3.45
+sunum,21,18,-11.6,-3.64
+ilkokul,27,22,-14.1,-3.65
+yaşamına uygun,32,27,-11.1,-3.76
+satış,17,14,-12.3,-3.81
+yaşamına,34,29,-11.5,-4.09
+aile yaşamına,34,29,-11.5,-4.09
+şehir merkezine,22,18,-15.3,-4.53
+sessiz,18,14,-14.0,-4.74

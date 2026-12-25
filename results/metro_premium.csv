@@ -1,0 +1,9 @@
+﻿model,station,pct,lo,hi,p,r2
+Raw difference in rent per m²,open,12.8,-4.5,33.1,0.1564,0.016
+Raw difference in rent per m²,planned,0.4,-12.2,14.9,0.951,0.016
+"Same size, age and features",open,14.7,5.7,24.6,0.0011,0.502
+"Same size, age and features",planned,6.2,-4.6,18.1,0.274,0.502
+…and same centrality and amenities,open,-4.6,-11.3,2.5,0.2004,0.622
+…and same centrality and amenities,planned,-2.6,-12.0,7.8,0.6087,0.622
+…and same district,open,4.3,-3.7,12.9,0.2983,0.723
+…and same district,planned,2.6,-4.9,10.7,0.5111,0.723

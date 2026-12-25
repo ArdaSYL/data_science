@@ -1,0 +1,5 @@
+﻿model,MAE_TL,median_error_pct,R2_log
+Baseline: median TL/m² × size,14133,28.4,0.121
+K-nearest neighbours,10310,18.9,0.551
+Ridge regression,8662,17.0,0.666
+Random forest,8019,14.0,0.702

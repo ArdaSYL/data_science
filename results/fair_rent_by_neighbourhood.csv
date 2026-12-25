@@ -1,0 +1,176 @@
+﻿district,neighbourhood,n,median_rent,metro_km,gap_pct
+Etimesgut,Balıkuyumcu Mahallesi,1,21000.0,18.64,-14.8
+Etimesgut,Ahi Mesut Mahallesi,2,38750.0,5.42,-14.6
+Sincan,Hürriyet Mahallesi,1,10500.0,34.1,-11.3
+Mamak,Zirvekent Mahallesi,1,12500.0,10.49,-11.1
+Çankaya,Barbaros Mahallesi,1,22000.0,1.55,-10.9
+Etimesgut,Atayurt Mahallesi,1,22000.0,14.03,-9.6
+Etimesgut,30 Ağustos Mahallesi,1,20000.0,4.24,-8.7
+Pursaklar,Saray Osmangazi Mahallesi,4,19000.0,8.5,-8.4
+Etimesgut,Yapracık Mahallesi,4,21750.0,7.31,-8.3
+Etimesgut,İstasyon Mahallesi,2,30500.0,4.1,-7.8
+Yenimahalle,Serhat Mahallesi,24,33000.0,0.87,-7.8
+Yenimahalle,Karşıyaka Mahallesi,1,21500.0,1.04,-7.8
+Keçiören,Aşağı Eğlence Mahallesi,1,25000.0,2.32,-7.8
+Gölbaşı,Eymir Mahallesi,1,25500.0,12.93,-7.7
+Akyurt,Saracalar Mahallesi,3,20500.0,12.23,-7.3
+Etimesgut,Alsancak Mahallesi,1,21500.0,4.75,-7.3
+Çankaya,Harbiye Mahallesi,4,36250.0,2.68,-7.0
+Sincan,Alcı Mahallesi,2,18000.0,23.41,-6.9
+Keçiören,Güçlükaya Mahallesi,1,23000.0,0.83,-6.7
+Etimesgut,Orhun Mahallesi,2,20250.0,7.08,-6.4
+Keçiören,23 Nisan Mahallesi,1,23000.0,1.02,-6.1
+Keçiören,Kafkas Mahallesi,1,23000.0,4.24,-6.0
+Mamak,General Zeki Doğan Mahallesi,3,25000.0,3.36,-5.9
+Çankaya,Ayrancı Mahallesi,1,29000.0,1.36,-5.8
+Mamak,Cengizhan Mahallesi,2,23500.0,5.88,-5.5
+Mamak,Aşık Veysel Mahallesi,1,24800.0,1.21,-5.2
+Keçiören,Şefkat Mahallesi,2,32000.0,0.5,-5.2
+Keçiören,Emrah Mahallesi,1,25000.0,1.9,-5.0
+Yenimahalle,Ergenekon Mahallesi,1,24500.0,1.22,-4.9
+Etimesgut,Yukarıyurtçu Mahallesi,9,28000.0,13.52,-4.7
+Gölbaşı,Taşpınar Mahallesi,27,50000.0,10.26,-4.6
+Yenimahalle,Ostim OSB Mahallesi,1,35000.0,1.25,-4.5
+Sincan,Saraycık Mahallesi,2,25250.0,6.17,-4.5
+Keçiören,İncirli Mahallesi,3,26000.0,2.22,-4.4
+Çankaya,Metin Oktay Mahallesi,1,26000.0,2.04,-4.4
+Sincan,Andiçen Mahallesi,2,24250.0,3.39,-4.3
+Yenimahalle,Yuvaköy Mahallesi,2,51250.0,2.77,-4.3
+Çankaya,Mürsel Uluç Mahallesi,3,37500.0,5.87,-4.3
+Çankaya,Aşağı Öveçler Mahallesi,1,29500.0,2.47,-4.1
+Yenimahalle,Çamlıca Mahallesi,1,30000.0,1.75,-3.9
+Yenimahalle,Tepealtı Mahallesi,1,32000.0,0.47,-3.9
+Keçiören,Şehit Kubilay Mahallesi,1,65000.0,2.78,-3.8
+Çankaya,Balgat Mahallesi,1,32000.0,0.81,-3.8
+Çankaya,Kocatepe Mahallesi,1,33750.0,0.46,-3.7
+Çankaya,Çamlıtepe Mahallesi,1,30000.0,0.32,-3.7
+Mamak,Bahçelerüstü Mahallesi,1,22000.0,2.29,-3.4
+Yenimahalle,Barıştepe Mahallesi,1,33000.0,2.26,-3.4
+Yenimahalle,Yeniçağ Mahallesi,1,29500.0,0.84,-3.3
+Gölbaşı,Karşıyaka Mahallesi,4,44500.0,11.77,-3.3
+Çankaya,İlkadım Mahallesi,3,42000.0,2.79,-3.2
+Yenimahalle,Ata Mahallesi,1,43500.0,2.04,-3.1
+Çankaya,Emek Mahallesi,4,45000.0,0.47,-3.0
+Çankaya,Koru Mahallesi,2,45000.0,1.03,-2.9
+Sincan,Gökçek Mahallesi,4,31500.0,0.49,-2.9
+Altındağ,Aydınlıkevler Mahallesi,2,32000.0,1.03,-2.9
+Mamak,Boğaziçi Mahallesi,2,22950.0,5.33,-2.9
+Yenimahalle,Çakırlar Mahallesi,1,39000.0,1.85,-2.8
+Mamak,Şahintepe Mahallesi,2,21625.0,3.67,-2.8
+Çankaya,Metin Akkuş Mahallesi,2,57500.0,4.89,-2.8
+Sincan,Pınarbaşı Mahallesi,1,23000.0,3.99,-2.7
+Mamak,Bahçeleriçi Mahallesi,1,20000.0,3.36,-2.6
+Etimesgut,Bağlıca Mahallesi,1,62000.0,4.89,-2.6
+Gölbaşı,Tulumtaş Mahallesi,2,25625.0,14.1,-2.6
+Gölbaşı,Örencik Mahallesi,1,36000.0,14.93,-2.5
+Etimesgut,Şehit Osman Avcı Mahallesi,3,32000.0,0.68,-2.5
+Etimesgut,Devlet Mahallesi,4,38750.0,0.42,-2.5
+Çubuk,Esenboğa Mahallesi,1,20000.0,17.94,-2.5
+Mamak,Akşemsettin Mahallesi,2,40000.0,7.39,-2.5
+Çankaya,Sakarya Mahallesi,5,69500.0,5.6,-2.5
+Mamak,Ege Mahallesi,2,36000.0,4.88,-2.4
+Gölbaşı,Seğmenler Mahallesi,3,35000.0,13.34,-2.3
+Çankaya,Korkutreis Mahallesi,1,32000.0,0.1,-2.2
+Çankaya,Mebusevleri Mahallesi,1,55000.0,0.29,-2.2
+Çankaya,Yıldızevler Mahallesi,4,51500.0,4.02,-2.2
+Mamak,Diriliş Mahallesi,1,25250.0,2.64,-2.1
+Sincan,Yunus Emre Mahallesi,1,27000.0,0.7,-2.0
+Altındağ,Yıldıztepe Mahallesi,1,25500.0,2.15,-1.8
+Çankaya,Konutkent Mahallesi,4,39250.0,2.27,-1.6
+Keçiören,Ovacık Mahallesi,2,47500.0,3.74,-1.5
+Keçiören,Karargahtepe Mahallesi,2,47500.0,1.17,-1.5
+Yenimahalle,Esentepe Mahallesi,1,42500.0,0.75,-1.5
+Çankaya,Yücetepe Mahallesi,1,58000.0,0.74,-1.4
+Çankaya,Çankaya Mahallesi,1,40000.0,3.61,-1.3
+Altındağ,Beşikkaya Mahallesi,1,25000.0,6.18,-0.9
+Çubuk,Fatih Mahallesi,1,20000.0,23.43,-0.9
+Çankaya,Sancak Mahallesi,2,69000.0,5.27,-0.8
+Altındağ,Atıfbey Mahallesi,1,36000.0,0.52,-0.6
+Yenimahalle,Susuz Mahallesi,3,62000.0,4.33,-0.6
+Çankaya,Sağlık Mahallesi,2,37750.0,0.31,-0.6
+Yenimahalle,Ergazi Mahallesi,2,38450.0,1.31,-0.4
+Keçiören,Basınevleri Mahallesi,1,35000.0,1.22,-0.4
+Mamak,Harman Mahallesi,1,25000.0,2.64,-0.3
+Çankaya,Aşıkpaşa Mahallesi,1,30000.0,2.67,-0.3
+Çankaya,100. Yıl Mahallesi,2,40250.0,2.6,-0.3
+Sincan,29 Ekim Mahallesi,1,25000.0,3.8,-0.1
+Yenimahalle,Kentkoop Mahallesi,2,37000.0,0.38,0.0
+Yenimahalle,Demetlale Mahallesi,1,33000.0,0.74,0.2
+Keçiören,Sancaktepe Mahallesi,1,39000.0,3.4,0.3
+Gölbaşı,İncek Mahallesi,5,35000.0,8.51,0.3
+Çankaya,Güzeltepe Mahallesi,3,42500.0,3.48,0.4
+Yenimahalle,Kardelen Mahallesi,3,45000.0,1.16,0.4
+Altındağ,Battalgazi Mahallesi,1,25000.0,5.04,0.5
+Çankaya,Çayyolu Mahallesi,1,72000.0,2.0,0.5
+Altındağ,Örnek Mahallesi,1,30000.0,1.93,0.5
+Etimesgut,Güzelkent Mahallesi,1,32500.0,0.31,0.7
+Çankaya,Mutlukent Mahallesi,2,71500.0,0.86,0.9
+Mamak,Kutlu Mahallesi,1,30000.0,2.73,0.9
+Yenimahalle,İlkyerleşim Mahallesi,1,36000.0,0.77,0.9
+Etimesgut,Şeker Mahallesi,1,36000.0,1.61,0.9
+Mamak,Fahri Korutürk Mahallesi,2,25875.0,4.77,1.1
+Keçiören,Uyanış Mahallesi,1,33000.0,0.5,1.1
+Yenimahalle,Işınlar Mahallesi,2,60500.0,0.73,1.1
+Çankaya,Dodurga Mahallesi,1,35000.0,6.95,1.2
+Yenimahalle,Aşağı Yahyalar Mahallesi,1,85000.0,1.46,1.3
+Keçiören,Bağlarbaşı Mahallesi,2,39625.0,1.01,1.3
+Çankaya,İlkbahar Mahallesi,5,55000.0,7.26,1.3
+Pursaklar,Saray Cumhuriyet Mahallesi,1,24500.0,9.13,1.4
+Çankaya,Keklik Pınarı Mahallesi,5,43000.0,5.6,1.5
+Çankaya,Cevizlidere Mahallesi,1,80000.0,3.01,1.7
+Etimesgut,Tunahan Mahallesi,1,52000.0,0.23,1.8
+Etimesgut,Oğuzlar Mahallesi,3,31000.0,4.32,1.9
+Etimesgut,Aşağıyurtçu Mahallesi,1,28500.0,15.47,2.0
+Mamak,Altıağaç Mahallesi,1,29500.0,3.22,2.1
+Altındağ,Karapürçek Mahallesi,1,31000.0,8.49,2.1
+Çankaya,Çiğdem Mahallesi,1,42000.0,3.3,2.1
+Yenimahalle,Çarşı Mahallesi,1,38500.0,0.8,2.2
+Çankaya,Şehit Cevdet Özdemir Mahallesi,1,43000.0,3.74,2.3
+Etimesgut,Eryaman Mahallesi,2,34750.0,0.55,2.4
+Çankaya,Ümit Mahallesi,1,45000.0,0.45,2.4
+Çankaya,Yukarı Bahçelievler Mahallesi,4,43500.0,0.67,2.4
+Çankaya,Kazım Özalp Mahallesi,1,47000.0,3.49,2.4
+Etimesgut,Erler Mahallesi,2,58500.0,0.64,2.5
+Çankaya,Huzur Mahallesi,1,89500.0,4.75,2.5
+Yenimahalle,Demetevler Mahallesi,1,46000.0,0.6,2.6
+Çankaya,Kızılırmak Mahallesi,2,81500.0,0.75,2.7
+Çankaya,Aziziye Mahallesi,1,45000.0,2.32,2.9
+Mamak,Durali Alıç Mahallesi,1,55000.0,5.23,3.1
+Çankaya,Oğuzlar Mahallesi,1,43000.0,1.33,3.1
+Mamak,Demirlibahçe Mahallesi,1,40000.0,0.9,3.3
+Çankaya,Yaşamkent Mahallesi,12,50000.0,3.56,3.4
+Çankaya,İlker Mahallesi,3,90000.0,6.16,3.5
+Yenimahalle,Cumhuriyet Mahallesi,4,41250.0,1.11,3.8
+Yenimahalle,Mehmet Akif Ersoy Mahallesi,2,44500.0,0.27,3.8
+Çankaya,Büyükesat Mahallesi,2,48000.0,3.41,4.1
+Çankaya,Devlet Mahallesi,1,50000.0,0.89,4.3
+Çankaya,Bahçelievler Mahallesi,1,57000.0,0.48,4.5
+Yenimahalle,Gazi Mahallesi,1,42500.0,1.8,4.5
+Çankaya,Ahlatlıbel Mahallesi,1,97500.0,8.9,4.5
+Keçiören,Ufuktepe Mahallesi,1,41500.0,2.01,4.5
+Çankaya,Kavaklıdere Mahallesi,3,45000.0,0.99,4.8
+Etimesgut,Yeni Bağlıca Mahallesi,10,44000.0,4.03,4.8
+Çankaya,İşçi Blokları Mahallesi,5,55000.0,1.85,4.9
+Etimesgut,Göksu Mahallesi,4,69000.0,1.58,5.0
+Keçiören,Kavacık Subayevleri Mahallesi,3,46000.0,0.54,5.4
+Çankaya,Birlik Mahallesi,3,42000.0,4.49,6.1
+Çankaya,Kırkkonaklar Mahallesi,1,47000.0,4.45,6.6
+Çankaya,Gaziosmanpaşa Mahallesi,1,115000.0,3.1,7.1
+Yenimahalle,Varlık Mahallesi,4,69500.0,1.13,7.1
+Akyurt,Balıkhisar Mahallesi,16,25000.0,15.03,7.2
+Etimesgut,Fatih Sultan Mahallesi,1,70000.0,3.5,7.2
+Çankaya,Mustafa Kemal Mahallesi,3,52500.0,0.86,7.7
+Mamak,Altınevler Mahallesi,2,32500.0,2.72,8.4
+Gölbaşı,Kızılcaşar Mahallesi,9,52000.0,8.21,8.7
+Çankaya,Hilal Mahallesi,1,65000.0,5.56,8.9
+Keçiören,Esertepe Mahallesi,1,51000.0,2.54,9.6
+Çankaya,Çukurambar Mahallesi,3,55000.0,0.8,9.6
+Keçiören,Ayvalı Mahallesi,5,61000.0,1.66,9.9
+Çankaya,Prof. Dr. Ahmet Taner Kışlalı Mahallesi,4,77500.0,1.38,10.0
+Altındağ,Zübeyde Hanım Mahallesi,4,53000.0,0.3,10.4
+Çankaya,Beytepe Mahallesi,6,65000.0,3.89,11.9
+Çankaya,Or-An Mahallesi,4,85000.0,7.15,12.2
+Yenimahalle,İnönü Mahallesi,4,54000.0,2.6,13.1
+Çankaya,Remzi Oğuz Arık Mahallesi,2,71000.0,1.4,13.8
+Etimesgut,Turkuaz Mahallesi,4,47400.0,13.27,16.7
+Çankaya,Alacaatlı Mahallesi,23,45000.0,4.73,17.4

@@ -1,0 +1,618 @@
+{
+ "n_pin_ok": 449,
+ "overview": {
+  "n": 449,
+  "neighbourhoods": 172,
+  "median_rent": 40000.0,
+  "median_rent_m2": 430.0,
+  "median_m2": 100.0,
+  "near_open": 104,
+  "near_planned": 119,
+  "near_planned_only": 103
+ },
+ "premium": [
+  {
+   "model": "Raw difference in rent per m²",
+   "station": "open",
+   "pct": 12.8,
+   "lo": -4.5,
+   "hi": 33.1,
+   "p": 0.1564,
+   "r2": 0.016
+  },
+  {
+   "model": "Raw difference in rent per m²",
+   "station": "planned",
+   "pct": 0.4,
+   "lo": -12.2,
+   "hi": 14.9,
+   "p": 0.951,
+   "r2": 0.016
+  },
+  {
+   "model": "Same size, age and features",
+   "station": "open",
+   "pct": 14.7,
+   "lo": 5.7,
+   "hi": 24.6,
+   "p": 0.0011,
+   "r2": 0.502
+  },
+  {
+   "model": "Same size, age and features",
+   "station": "planned",
+   "pct": 6.2,
+   "lo": -4.6,
+   "hi": 18.1,
+   "p": 0.274,
+   "r2": 0.502
+  },
+  {
+   "model": "…and same centrality and amenities",
+   "station": "open",
+   "pct": -4.6,
+   "lo": -11.3,
+   "hi": 2.5,
+   "p": 0.2004,
+   "r2": 0.622
+  },
+  {
+   "model": "…and same centrality and amenities",
+   "station": "planned",
+   "pct": -2.6,
+   "lo": -12.0,
+   "hi": 7.8,
+   "p": 0.6087,
+   "r2": 0.622
+  },
+  {
+   "model": "…and same district",
+   "station": "open",
+   "pct": 4.3,
+   "lo": -3.7,
+   "hi": 12.9,
+   "p": 0.2983,
+   "r2": 0.723
+  },
+  {
+   "model": "…and same district",
+   "station": "planned",
+   "pct": 2.6,
+   "lo": -4.9,
+   "hi": 10.7,
+   "p": 0.5111,
+   "r2": 0.723
+  }
+ ],
+ "open_equals_planned_p": 0.7132,
+ "premium_by_cutoff": {
+  "500": {
+   "n_open": 33,
+   "n_planned": 44,
+   "open": {
+    "pct": -7.0,
+    "lo": -14.3,
+    "hi": 1.0,
+    "p": 0.0834
+   },
+   "planned": {
+    "pct": -2.7,
+    "lo": -12.7,
+    "hi": 8.6,
+    "p": 0.6287
+   }
+  },
+  "750": {
+   "n_open": 60,
+   "n_planned": 88,
+   "open": {
+    "pct": -6.9,
+    "lo": -13.5,
+    "hi": 0.2,
+    "p": 0.0564
+   },
+   "planned": {
+    "pct": -1.5,
+    "lo": -11.7,
+    "hi": 9.8,
+    "p": 0.7833
+   }
+  },
+  "1000": {
+   "n_open": 104,
+   "n_planned": 119,
+   "open": {
+    "pct": -4.6,
+    "lo": -11.3,
+    "hi": 2.5,
+    "p": 0.2004
+   },
+   "planned": {
+    "pct": -2.6,
+    "lo": -12.0,
+    "hi": 7.8,
+    "p": 0.6087
+   }
+  },
+  "1500": {
+   "n_open": 134,
+   "n_planned": 186,
+   "open": {
+    "pct": -5.3,
+    "lo": -12.0,
+    "hi": 1.9,
+    "p": 0.1466
+   },
+   "planned": {
+    "pct": -6.6,
+    "lo": -14.4,
+    "hi": 1.9,
+    "p": 0.126
+   }
+  },
+  "2000": {
+   "n_open": 158,
+   "n_planned": 231,
+   "open": {
+    "pct": -5.2,
+    "lo": -12.5,
+    "hi": 2.7,
+    "p": 0.194
+   },
+   "planned": {
+    "pct": -7.9,
+    "lo": -15.1,
+    "hi": -0.1,
+    "p": 0.0468
+   }
+  }
+ },
+ "robustness": {
+  "pins within 500 m of the stated area": {
+   "n": 397,
+   "open": {
+    "pct": -4.3,
+    "lo": -11.4,
+    "hi": 3.4,
+    "p": 0.2703
+   },
+   "planned": {
+    "pct": -5.1,
+    "lo": -14.2,
+    "hi": 5.0,
+    "p": 0.3088
+   }
+  },
+  "without the daily-rental category": {
+   "n": 446,
+   "open": {
+    "pct": -4.4,
+    "lo": -11.1,
+    "hi": 2.7,
+    "p": 0.2171
+   },
+   "planned": {
+    "pct": -3.1,
+    "lo": -12.1,
+    "hi": 7.0,
+    "p": 0.5364
+   }
+  },
+  "central districts only (within 15 km of Kizilay)": {
+   "n": 270,
+   "open": {
+    "pct": -2.0,
+    "lo": -9.5,
+    "hi": 6.1,
+    "p": 0.6111
+   },
+   "planned": {
+    "pct": -1.4,
+    "lo": -10.7,
+    "hi": 8.9,
+    "p": 0.7776
+   }
+  }
+ },
+ "rent_m2_by_band": {
+  "<0.5": {
+   "size": 33,
+   "median": 412.0
+  },
+  "0.5–1": {
+   "size": 71,
+   "median": 519.0
+  },
+  "1–2": {
+   "size": 54,
+   "median": 403.0
+  },
+  "2–4": {
+   "size": 89,
+   "median": 367.0
+  },
+  "4–8": {
+   "size": 106,
+   "median": 439.0
+  },
+  "8+": {
+   "size": 96,
+   "median": 435.0
+  }
+ },
+ "claims_repeated_adverts_removed": 20,
+ "claims": {
+  "adverts_checked": 504,
+  "mention_metro": 115,
+  "claim_near": 65,
+  "says_station_is_planned": 4,
+  "claim_near_true": 48,
+  "precision": 0.738,
+  "recall": 0.429,
+  "median_km_when_claimed": 0.59,
+  "share_true_by_cutoff": {
+   "500": 0.415,
+   "1000": 0.738,
+   "1500": 0.815,
+   "2000": 0.938
+  },
+  "claims_nearer_to_planned_station": 9
+ },
+ "stated": {
+  "n": 27,
+  "median_ratio": 1.02
+ },
+ "models": [
+  {
+   "model": "Baseline: median TL/m² × size",
+   "MAE_TL": 14133,
+   "median_error_pct": 28.4,
+   "R2_log": 0.121
+  },
+  {
+   "model": "K-nearest neighbours",
+   "MAE_TL": 10310,
+   "median_error_pct": 18.9,
+   "R2_log": 0.551
+  },
+  {
+   "model": "Ridge regression",
+   "MAE_TL": 8662,
+   "median_error_pct": 17.0,
+   "R2_log": 0.666
+  },
+  {
+   "model": "Random forest",
+   "MAE_TL": 8019,
+   "median_error_pct": 14.0,
+   "R2_log": 0.702
+  }
+ ],
+ "best_model": "Random forest",
+ "fair": {
+  "areas": 175,
+  "areas_5plus": 15,
+  "cheapest": [
+   {
+    "district": "Yenimahalle",
+    "neighbourhood": "Serhat Mahallesi",
+    "n": 24,
+    "median_rent": 33000.0,
+    "metro_km": 0.87,
+    "gap_pct": -7.8
+   },
+   {
+    "district": "Etimesgut",
+    "neighbourhood": "Yukarıyurtçu Mahallesi",
+    "n": 9,
+    "median_rent": 28000.0,
+    "metro_km": 13.52,
+    "gap_pct": -4.7
+   },
+   {
+    "district": "Gölbaşı",
+    "neighbourhood": "Taşpınar Mahallesi",
+    "n": 27,
+    "median_rent": 50000.0,
+    "metro_km": 10.26,
+    "gap_pct": -4.6
+   },
+   {
+    "district": "Çankaya",
+    "neighbourhood": "Sakarya Mahallesi",
+    "n": 5,
+    "median_rent": 69500.0,
+    "metro_km": 5.6,
+    "gap_pct": -2.5
+   },
+   {
+    "district": "Gölbaşı",
+    "neighbourhood": "İncek Mahallesi",
+    "n": 5,
+    "median_rent": 35000.0,
+    "metro_km": 8.51,
+    "gap_pct": 0.3
+   },
+   {
+    "district": "Çankaya",
+    "neighbourhood": "İlkbahar Mahallesi",
+    "n": 5,
+    "median_rent": 55000.0,
+    "metro_km": 7.26,
+    "gap_pct": 1.3
+   }
+  ],
+  "priciest": [
+   {
+    "district": "Çankaya",
+    "neighbourhood": "Alacaatlı Mahallesi",
+    "n": 23,
+    "median_rent": 45000.0,
+    "metro_km": 4.73,
+    "gap_pct": 17.4
+   },
+   {
+    "district": "Çankaya",
+    "neighbourhood": "Beytepe Mahallesi",
+    "n": 6,
+    "median_rent": 65000.0,
+    "metro_km": 3.89,
+    "gap_pct": 11.9
+   },
+   {
+    "district": "Keçiören",
+    "neighbourhood": "Ayvalı Mahallesi",
+    "n": 5,
+    "median_rent": 61000.0,
+    "metro_km": 1.66,
+    "gap_pct": 9.9
+   },
+   {
+    "district": "Gölbaşı",
+    "neighbourhood": "Kızılcaşar Mahallesi",
+    "n": 9,
+    "median_rent": 52000.0,
+    "metro_km": 8.21,
+    "gap_pct": 8.7
+   },
+   {
+    "district": "Akyurt",
+    "neighbourhood": "Balıkhisar Mahallesi",
+    "n": 16,
+    "median_rent": 25000.0,
+    "metro_km": 15.03,
+    "gap_pct": 7.2
+   },
+   {
+    "district": "Çankaya",
+    "neighbourhood": "İşçi Blokları Mahallesi",
+    "n": 5,
+    "median_rent": 55000.0,
+    "metro_km": 1.85,
+    "gap_pct": 4.9
+   }
+  ]
+ },
+ "words": {
+  "tested": 562,
+  "up": [
+   {
+    "word": "kapalı otopark",
+    "n": 88,
+    "areas": 48,
+    "diff_pct": 13.3,
+    "t": 4.78
+   },
+   {
+    "word": "salonu",
+    "n": 50,
+    "areas": 35,
+    "diff_pct": 16.2,
+    "t": 4.78
+   },
+   {
+    "word": "kapalı",
+    "n": 186,
+    "areas": 84,
+    "diff_pct": 10.4,
+    "t": 4.74
+   },
+   {
+    "word": "prestijli",
+    "n": 86,
+    "areas": 40,
+    "diff_pct": 11.4,
+    "t": 4.6
+   },
+   {
+    "word": "açık kapalı",
+    "n": 53,
+    "areas": 34,
+    "diff_pct": 15.2,
+    "t": 4.55
+   },
+   {
+    "word": "blok",
+    "n": 61,
+    "areas": 25,
+    "diff_pct": 11.9,
+    "t": 4.37
+   },
+   {
+    "word": "seçkin",
+    "n": 50,
+    "areas": 25,
+    "diff_pct": 15.1,
+    "t": 4.05
+   },
+   {
+    "word": "spor salonu",
+    "n": 31,
+    "areas": 25,
+    "diff_pct": 17.8,
+    "t": 4.01
+   },
+   {
+    "word": "şarj",
+    "n": 18,
+    "areas": 17,
+    "diff_pct": 22.0,
+    "t": 3.94
+   },
+   {
+    "word": "makinesi",
+    "n": 76,
+    "areas": 30,
+    "diff_pct": 10.5,
+    "t": 3.86
+   },
+   {
+    "word": "lüks",
+    "n": 35,
+    "areas": 25,
+    "diff_pct": 18.3,
+    "t": 3.84
+   },
+   {
+    "word": "bulaşık makinesi",
+    "n": 65,
+    "areas": 23,
+    "diff_pct": 10.8,
+    "t": 3.76
+   }
+  ],
+  "down": [
+   {
+    "word": "durağına",
+    "n": 24,
+    "areas": 11,
+    "diff_pct": -12.1,
+    "t": -3.09
+   },
+   {
+    "word": "kombili",
+    "n": 18,
+    "areas": 17,
+    "diff_pct": -14.3,
+    "t": -3.33
+   },
+   {
+    "word": "kızılay",
+    "n": 32,
+    "areas": 28,
+    "diff_pct": -14.2,
+    "t": -3.42
+   },
+   {
+    "word": "ortaokul",
+    "n": 20,
+    "areas": 18,
+    "diff_pct": -15.2,
+    "t": -3.45
+   },
+   {
+    "word": "sunum",
+    "n": 21,
+    "areas": 18,
+    "diff_pct": -11.6,
+    "t": -3.64
+   },
+   {
+    "word": "ilkokul",
+    "n": 27,
+    "areas": 22,
+    "diff_pct": -14.1,
+    "t": -3.65
+   },
+   {
+    "word": "yaşamına uygun",
+    "n": 32,
+    "areas": 27,
+    "diff_pct": -11.1,
+    "t": -3.76
+   },
+   {
+    "word": "satış",
+    "n": 17,
+    "areas": 14,
+    "diff_pct": -12.3,
+    "t": -3.81
+   },
+   {
+    "word": "yaşamına",
+    "n": 34,
+    "areas": 29,
+    "diff_pct": -11.5,
+    "t": -4.09
+   },
+   {
+    "word": "aile yaşamına",
+    "n": 34,
+    "areas": 29,
+    "diff_pct": -11.5,
+    "t": -4.09
+   },
+   {
+    "word": "şehir merkezine",
+    "n": 22,
+    "areas": 18,
+    "diff_pct": -15.3,
+    "t": -4.53
+   },
+   {
+    "word": "sessiz",
+    "n": 18,
+    "areas": 14,
+    "diff_pct": -14.0,
+    "t": -4.74
+   }
+  ]
+ },
+ "copied_adverts_over_90pct_similar": 71,
+ "segments": [
+  {
+   "segment": 0,
+   "n": 116,
+   "rent": 36000.0,
+   "rent_m2": 320.7,
+   "m2": 120.0,
+   "age": 25.0,
+   "centre_km": 6.3,
+   "metro_km": 2.3,
+   "top_district": "Çankaya"
+  },
+  {
+   "segment": 1,
+   "n": 149,
+   "rent": 41000.0,
+   "rent_m2": 605.8,
+   "m2": 70.0,
+   "age": 2.0,
+   "centre_km": 10.2,
+   "metro_km": 2.3,
+   "top_district": "Çankaya"
+  },
+  {
+   "segment": 2,
+   "n": 95,
+   "rent": 65000.0,
+   "rent_m2": 343.8,
+   "m2": 175.0,
+   "age": 6.0,
+   "centre_km": 8.6,
+   "metro_km": 3.4,
+   "top_district": "Çankaya"
+  },
+  {
+   "segment": 3,
+   "n": 89,
+   "rent": 28500.0,
+   "rent_m2": 428.6,
+   "m2": 92.0,
+   "age": 0.0,
+   "centre_km": 20.5,
+   "metro_km": 12.2,
+   "top_district": "Gölbaşı"
+  }
+ ]
+}
