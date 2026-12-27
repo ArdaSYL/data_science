@@ -2,7 +2,7 @@
 
 Usage:  python 03_clean_join.py
 Output: data/processed/listings.csv, stations.csv, districts.geojson, neighbourhoods.geojson
-Every row that is dropped is counted and printed, so the poster can report it.
+Every row that is dropped is counted and printed, so the report can state it.
 """
 import json
 import re

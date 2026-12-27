@@ -31,7 +31,7 @@ Choose **Run > Run All Cells**. It takes about a minute, needs no internet, and 
 | `figures/` | Charts; `fair_rent_map.html` is an interactive map (needs internet) |
 | `results/` | Result tables |
 
-To rebuild every table and figure from the raw data, run scripts 03, 04 and 05 in order, for example `python code/03_clean_join.py`. Scripts 01 and 02 collected the data and do not need to run again. Adverts change over time, so collecting again would give different numbers.
+To rebuild every table and figure from the raw data, run scripts 03 and 04 in order, for example `python code/03_clean_join.py`. Scripts 01 and 02 collected the data and do not need to run again. Adverts change over time, so collecting again would give different numbers.
 
 ## Data and privacy
 
